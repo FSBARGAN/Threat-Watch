@@ -1,0 +1,24 @@
+# Secrets and sessions
+.env
+*.session
+*.session-journal
+
+# Private tracking list (use config/keywords.example.json as a template)
+config/keywords.json
+
+# Collected data
+data/*
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+venv*/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
